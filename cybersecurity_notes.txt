@@ -1,0 +1,271 @@
+*Malware - malicious  software 
+- key stroke logging - key logger
+- screeen capture
+- data theft 
+*Virus - malicious code 
+*Ransomeware - encrypt  files, demand payment crypto-bitcoin
+bitcoin -wallet address only no username
+famous ransomeware - crypto locker
+royal ransomeware group - double exortion tactics
+ 
+*Worm - replicate 
+- hindi kailangan open ng file 
+
+*Spyware
+- dahilan kung bakit nagkaroon ng keylogger
+-e.g nso pegasus  
+* Blue Team Response 
+- abnormal behaviour
+- monitoring network traffic
+*Virut
+-infect with executable file
+-botnet- nakasali ang network
+ 
+-  
+*Sality - family of malicious software 
+
+-file infector
+
+- pumasok sa local 
+*pip install psutil matplotlin
+-psutil - processors,
+-matplotlib - data ultilazation library 
+- gumagawa ng charts, graphs
+
+*HIDS - filter out
+*passkey - cryptographic credential that replaces passwords
+-key pair  - public key and private key
+public key - stored in server 
+private key 
+* DEFENSE
+*Wazuh kali linux
+- 8gb ram
+- 30gb hard disk
+- 2 processor
+rocky linux - blue onyxifc
+
+DEBUGGING WAZUH in windows 
+-drive c
+-program files
+-ossec-agent
+-run win32ui.exe
+-then go to view.config
+-then change the ip address
+-then click Manage then stop and start
+- click refresh button to display the authentication key
+
+*ftk imager 
+- forensic files 
+image creation
+-smart - md5 security
+-E01 -  end case 2 security  md5 and sha1 
+-aff - enhance but downside autopsy 
+
+**Day 3 DFIR - Data Forensics Incident Response
+to check if legit ang app
+certutil -hashfile SERVER_EVAL_x64FRE_en-us.iso SHA256 
+- SHA256 hash of SERVER_EVAL_x64FRE_en-us.iso:
+3e4fa6d8507b554856fc9ca6079cc402df11a8b79344871669f0251535255325
+CertUtil: -hashfile command completed successfully.
+- masgrave.dev - microsoft activation scripts (MAS)
+
+* Volatility Framework
+- Volatile Data
+-3 way TCP handshake 
+-wireshark 
+-SYN - synchronized
+-SYN ACK - synchronize acknwoledged
+-ACK -acknowledged
+-veracrypt,bitlock
+
+* Windows R \\10.91.1.10\c$
+*yarascan
+-python -m pip install yara yara_x pycryptodome pefile
+-dumpit.exe
+*hierarchy of trust - task manager 
+number 4 - system registry
+smss - 4
+csrss - client server
+>terminal command - python vol.py -f WIN-DM8Q7UH57K1-20250827-025328.dmp windows.netstat
+
+* TCP handshake
+* DDOS
+Mitigation
+*CDN - Content Delivery Network 
+*WAF
+terminal command  - strings.exe -n 5 WIN-DM8Q7UH57K1-20250827-025328.dmp | findstr /i "pornhub onlyfans"
+
+*elastic stack sys logs gui
+*filebeat
+*magnet forensics 
+*EDDv310 - data view
+*kibana 
+*filebeat
+***DNS
+-hmailserver
+-Thunderbird
+
+imap - realtime 
+pop3 -kelangan e refresh ang browser para makita ang mail 
+
+*** DAY 4
+- Site Resiliency and Data Recovery Protocol/Procedure
+- Protect your Data
+-3-2-1 Method
+
+Task1 
+
+host - 10.91.1.10
+vm - 10.91.1.8
+
+lab: - prepare server for redundacy and HA
+failover clustering + correct backup procedure 
+dic
+
+cmd
+powershell
+set 
+rename -computer azad91
+Rule1 in Data Protection: 321 Rule
+3 copies of important Data : 1 copy for Production + 2 Backups
+*3 types of backup
+-full backup
+-incremental backup
+-differential backup
+App: Veamm,backup exec,emc,veritas
+nobudged : backup server, bacula
+* rubrik app - backup app
+
+* ITS NOT BACKUP IF IT CANT BE RESTORED 
+* BEST PRACTICE NO1 : DATA IS  GOLD PROTECT
+*SAN - storage area network - smb
+*NAS - Network attach storage - 
+
+* PENETRATION TESTING
+ * TASK 3 
+ - KNOWING THE 3 KINDS FOR NETWORK,SYSTEMS, COMPTECH I: "IT"
+- bridgedid: 
+-orange lan port -sacrifice,patay ang isang cable 
+*TYPES OF IT
+- HIGHLY QUALIFIED/DESERVING - 24576/1
+- NOT QUALIFIED - BOBO - 32768 - default unprotected  on bridge identifier 
+- HIGHLY QUALIFIED - BANGAG
+
+*stp
+*arp 
+
+*yersinia - destroy vlan  attack layer 2
+config t
+spanning-tree vlan 1-999
+end
+
+
+
+how to attack 135
+ipc - internet process 
+
+
+*** TOP 10 OWASP
+*link - https://coda.io/d/OWASP_dx5_JPV5FDj/OWASP_suPlfUhA#_luTtVzmo
+Open web application project
+* SQL injection ' OR 1=1-- 
+* SONY 2011
+ 
+*SSRF 
+
+1. a. worm - tama
+2. b. tama
+3. b. tama
+4.c.t
+5.b t
+6.b t
+7.b t
+8.c m
+9.b t
+10.a t
+11.b t
+12.a t
+13.b t
+14.identification
+14. d m
+15d  m 
+16 b t
+17.broken access control
+18.injection
+19.insecure design
+20.security misconfiguration 
+21 ssrf
+
+
+***********DAY 5 ******************
+RULE
+
+"IF it cant me measured, it can not be improved"
+"if not documented, it never happened "
+****** ****SOC 
+1. Phishing/Suspicious Email Ticket
+2. Malware/Endpoint Compromise
+3. Unauthorized Access /Account Compromise
+4.Data Exfiltration/Sensitive Data Exposure
+5. Network Intrusion /Reconnaissance 
+
+
+Tier 1 – SOC Alert Analyst Frontline Monitoring 
+Tier 2 – Incident Response
+Tier 3 – Threat Hunter /Forensic Expert
+Tier 4 – SOC Engineer / Architect
+Tier 5 – SOC Manager/CISO/Threat Intelligence Lead
+
+** TRUSTWAVE - outsource cybersecurity 
+
+*** SOC Services Outsourced 
+
+1. Threat Monitoring and Detection 
+2. Incident Response and Containment
+3. Digital Forensics and Evidence Collection
+4. Malware and Threat Analysis
+5. Post-Incident Reporting and Threat Intelligence
+
+** SLA - Service Level Agreements 
+SOC DFIR Service Level Agreements 
+1. MTTD - Mean Time to Detect
+2. MTTR - Mean Time Respond/Contain
+3. MTTC/Resolution SLA - Mean Time to Close (Full Resolution)
+
+* NIST csf 2.0 
+public facing website
+
+* proxy server - public facing website 
+*PAT 
+*********************************
+***** itago ang tinuud na ip address**********
+config t
+no access-list 8
+access-list 8 permit host 192.168.103.21
+access-list 8 permit host 192.168.103.22
+Int Gi 3
+ ip nat Inside
+Int gi 1
+ ip nat Outside
+IP Nat inside source static tcp 192.168.103.21 80 208.8.8.121 80
+IP Nat inside source static tcp 192.168.103.21 80 208.8.8.121 8080
+IP Nat inside source static tcp 192.168.103.21 443 208.8.8.121 443
+IP Nat inside source static tcp 192.168.103.21 443 208.8.8.121 8443
+!for www.surebet22.com
+IP Nat inside source static tcp 192.168.103.22 80 208.8.8.122 80
+IP Nat inside source static tcp 192.168.103.22 80 208.8.8.122 8080
+IP Nat inside source static tcp 192.168.103.22 443 208.8.8.122 443
+IP Nat inside source static tcp 192.168.103.22 443 208.8.8.122 8443
+IP nat inside source list 8 int gi 1 Overload
+end
+show ip nat translation
+*********************end******************************************
+
+service -vpn deployment 
+ 
+SOC analyst
+- Vmware workstation
+image: sophos ova
+image: kali linux 
+image:
+
